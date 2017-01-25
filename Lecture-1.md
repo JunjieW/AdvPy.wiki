@@ -8,3 +8,9 @@
 2. 
 
 # Assignments 
+``` bash
+# sort content of file, specifying the key
+# http://unix.stackexchange.com/a/78926
+sort -t '\t' -k9,9 -k14,14 -k16,16n
+(remember you need to specify where sort keys start and where they end, otherwise (as in when you use -k9 instead of -k9,9) they end at the end of the line).
+```
