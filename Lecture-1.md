@@ -24,6 +24,22 @@ $ echo 'some_text_in_single_quote'
 
 # redirect text to a text file (append to the end of the file)
 $ echo 'some_text_in_single_quote' >> <path_to_a_file>
+
+# use -e option to interpret escaped special character
+$ echo -e "Hello\nworld"
 ```
 
 2. Loop
+http://swcarpentry.github.io/shell-novice/05-loop/
+``` bash
+for <var_name> in <a_list>
+do
+   # do something here
+done
+
+# for example
+for filename in data_*.txt
+do
+   # do something here
+done
+```
