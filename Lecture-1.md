@@ -7,6 +7,24 @@
 1. Download a set of data for practice: http://swcarpentry.github.io/shell-novice/setup/
 2. 
 
+# Lab 
+1. pipes, diff of > (truncate) and >> (append)
+2. filter and wildcards. wildcards can be very complex, but simple syntax are used often. 
+3. `wc` command
+4. `cut` command
+5. `tail` and `head`
+6. shell history 
+``` bash
+$ !$ # which retrieves the last word of the last command. 
+$ <command> !$ # to another execute the command on the last parameter of the last command
+```
+1024. Milse: funny commands 
+``` bash
+$ yes # print type y's endlessly
+$ uniq  # removes adjacent duplicated lines from its input. use `sort` command to get unique for each one
+```
+
+
 # Assignments 
 * 1. Sort content of file, specifying the key. Remember you need to specify where sort keys start and where they end, otherwise (as in when you use -k9 instead of -k9,9) they end at the end of the line.
 ``` bash
@@ -42,6 +60,11 @@ for filename in data_*.txt
 do
    # do something here
 done
+
+# dry-run technique for simply debug shell script
+# The way to check what a loop would do is to echo the commands it would run instead of actually running them.
+
+
 ```
 
-* 
+
