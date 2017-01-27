@@ -68,6 +68,9 @@ $ wc -l | sort -n
 $ bash -x <a_script.sh>
 ```
 
+10. grep. “grep” is a contraction of “global/regular expression/print”. grep finds and prints lines in files that match a pattern.
+
+
 1024. Milse: funny commands 
 ``` bash
 # print type y's endlessly
