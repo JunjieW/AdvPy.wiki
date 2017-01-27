@@ -9,15 +9,53 @@
 
 # Lab 
 1. pipes, diff of > (truncate) and >> (append)
+
 2. filter and wildcards. wildcards can be very complex, but simple syntax are used often. 
+
 3. `wc` command
-4. `cut` command
+
+4. `cut` command 
+```bash
+#TODO
+```
+
 5. `tail` and `head`
+```bash
+#TODO
+```
+
+6. double quotes vs single quote
+```bash
+#TODO
+```
+
 6. shell history 
 ``` bash
 $ !$ # which retrieves the last word of the last command. 
 $ <command> !$ # to another execute the command on the last parameter of the last command
 ```
+```bash
+# build a simple script from history
+$ history | tail -n <number_of_commands> > <your_simple_script.sh>
+```
+
+7. shell script basic
+```
+# To get the argument when running a script, use $<number_starts_from_1> or $@ to get all arguments
+echo $1
+echo $@
+```
+
+
+8. standard input & stdout & stderr. 
+
+```bash
+# Interesting fact
+# In the following code, wc assumes it is supposed to process standard input, so it just 
+# sits there and waits for us to give it some data interactively
+$ wc -l | sort -n
+```
+
 1024. Milse: funny commands 
 ``` bash
 # print type y's endlessly
