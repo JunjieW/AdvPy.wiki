@@ -8,13 +8,13 @@
 2. 
 
 # Assignments 
-1. Sort content of file, specifying the key. Remember you need to specify where sort keys start and where they end, otherwise (as in when you use -k9 instead of -k9,9) they end at the end of the line.
+* 1. Sort content of file, specifying the key. Remember you need to specify where sort keys start and where they end, otherwise (as in when you use -k9 instead of -k9,9) they end at the end of the line.
 ``` bash
 # http://unix.stackexchange.com/a/78926
 $ sort -t '\t' -k9,9 -k14,14 -k16,16n
 ```
 
-2. date & pipline & redirect
+* 2. date & pipline & redirect
 ```bash
 # show current date and time
 $ echo date 
@@ -29,7 +29,7 @@ $ echo 'some_text_in_single_quote' >> <path_to_a_file>
 $ echo -e "Hello\nworld"
 ```
 
-2. Loop
+* 3. Loop
 http://swcarpentry.github.io/shell-novice/05-loop/
 ``` bash
 for <var_name> in <a_list>
@@ -43,3 +43,5 @@ do
    # do something here
 done
 ```
+
+* 
