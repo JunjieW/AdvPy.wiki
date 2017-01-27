@@ -41,7 +41,8 @@ $ history | tail -n <number_of_commands> > <your_simple_script.sh>
 
 7. shell script basic
 ```
-# To get the argument when running a script, use $<number_starts_from_1> or $@ to get all arguments
+# To get the argument when running a script, 
+# use $<number_starts_from_1> or $@ to get all arguments
 echo $1
 echo $@
 ```
@@ -54,6 +55,17 @@ echo $@
 # In the following code, wc assumes it is supposed to process standard input, so it just 
 # sits there and waits for us to give it some data interactively
 $ wc -l | sort -n
+```
+
+9. debug
+```bash
+# (1) dry-run
+# dry-run technique for debugging simple shell script
+# The way to check what a loop would do is to echo the commands 
+# it would run instead of actually running them.
+
+# (2) use -x option when run a script by bash command
+$ bash -x <a_script.sh>
 ```
 
 1024. Milse: funny commands 
@@ -102,12 +114,6 @@ for filename in data_*.txt
 do
    # do something here
 done
-
-# dry-run technique for simply debug shell script
-# The way to check what a loop would do is to echo the commands 
-# it would run instead of actually running them.
-
-
 ```
 
 
