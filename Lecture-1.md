@@ -20,8 +20,12 @@ $ <command> !$ # to another execute the command on the last parameter of the las
 ```
 1024. Milse: funny commands 
 ``` bash
-$ yes # print type y's endlessly
-$ uniq  # removes adjacent duplicated lines from its input. use `sort` command to get unique for each one
+# print type y's endlessly
+$ yes 
+
+# removes adjacent duplicated lines from its input. 
+# use `sort` command to get unique for each one
+$ uniq  
 ```
 
 
@@ -62,7 +66,8 @@ do
 done
 
 # dry-run technique for simply debug shell script
-# The way to check what a loop would do is to echo the commands it would run instead of actually running them.
+# The way to check what a loop would do is to echo the commands 
+# it would run instead of actually running them.
 
 
 ```
