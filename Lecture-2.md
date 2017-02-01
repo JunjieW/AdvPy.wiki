@@ -77,3 +77,19 @@ $ git checkout <a_file> # recover the file from HEAD, by default
 $ git checkout <HEAD~N | SHA_ID> <a_file> # recover the file from older commit
 ```
 ![Git-in-Cartoon](https://swcarpentry.github.io/git-novice/fig/git_staging.svg)
+
+### Git Ignore
+* Repo .gitinore: adding in the root directory of the repo
+* If you want to share this .gitignore to people, add and commit it to the repo, otherwise, keep it local and never add it to that repo
+* What if you want to add a file that is set to ignore in .gitignore? 
+```bash
+$ git add -f <the_file> # use the -f option
+# otherwise, git will reminds you of 
+The following paths are ignored by one of your .gitignore files:
+<the_file>
+Use -f if you really want to add them.
+```
+* Check what are ignored in this repo
+```bash
+$ git status --ignored # this comes really handy
+```
