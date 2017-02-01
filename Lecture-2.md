@@ -35,6 +35,13 @@ $ git log --oneline
 # other useful options of git log
 $ git log --oneline --graph --all --decorate
 ```
+* Search thru commit for a specific change
+```bash
+$ git log --patch mars.txt
+# You should get a long list of output, and you should 
+# be able to see both commit messages and the difference between each commit.
+# Then redirect output to grep command to search
+```
 * Git author vs. commiter
 ```bash
 # to see 
