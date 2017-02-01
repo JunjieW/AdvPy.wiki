@@ -42,3 +42,38 @@ $ git log --format=full
 # to assign
 $ git commit --author="name<email@he.re>"
 ```
+* The HEAD
+```bash
+# refer to the most recent commit of the working directory by 
+# using the identifier HEAD
+$ git diff HEAD <a_file_changed_but_not_add> 
+# refer to older commit, use HEAD~<A_NUMBER>
+$ git diff HEAD~1 mars.txt # one commit older
+$ git diff HEAD~2 mars.txt # tow commit older
+```
+* Dettached HEAD warning & reattaching HEAD
+```bash
+$ git checkout <HEAD~N | SHA_ID>
+Note: checking out '0cc45963'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by performing another checkout.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -b with the checkout command again. Example:
+
+  git checkout -b <new-branch-name>
+
+HEAD is now at 0cc4596... 
+```
+```bash
+# to get back, just checkout the branch where you are
+$ git checkout <the_branch_you_are_at>
+```
+* Get rid of staged but not-committed changes (Unstage)
+```bash
+$ git checkout <a_file> # recover the file from HEAD, by default
+$ git checkout <HEAD~N | SHA_ID> <a_file> # recover the file from older commit
+```
+![Git-in-Cartoon](https://swcarpentry.github.io/git-novice/fig/git_staging.svg)
