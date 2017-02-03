@@ -100,3 +100,40 @@ Use -f if you really want to add them.
 ```bash
 $ git status --ignored # this comes really handy
 ```
+
+
+***
+### Lab 2
+* git fetch vs pull
+* git rebase
+
+# 
+
+
+# branching & gitflow
+```bash
+$ branch -v -a # see all branches, including remote
+```
+
+
+# remove commits from current branch, use reset command
+```bash
+# if you want to keep those commits, new a branch before reset HEAD
+git branch <new_branch_name> 
+# reset HEAD, and lose those change (so that's why we new a branch before we reset)
+git reset --hard HEAD~3 
+```
+
+* remove file from git's tracking
+
+```bash
+# (1) option one: delete it, commit, then add it to gitignore
+$ git rm 
+$ <the_file_name> >> .gitignore 
+```
+
+
+```bash
+# (2) option two: remove command
+$ git remove --cached <filename>
+```
