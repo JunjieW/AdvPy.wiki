@@ -117,3 +117,15 @@ In [41]: %timeit -n1000 '%' in letters
 ```
 
 
+### String Concatenation
+* Strings in Python are immutable
+* As always: built-in is faster. E.g. `str_a += str_b` is slower than `str_a.join(str_b)`. Since join takes an iterable as an argument it is effectively doing the same thing as the loop 
+* In this case, built-in function out-perform built-in operator
+
+
+### Decorator
+* Can be used to cache result by using decorator
+* 
+
+
+
