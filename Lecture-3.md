@@ -56,7 +56,6 @@ In [14]: %timeit -n1 list(map(operator.add, random_numbers, random_numbers2))
 ```
 
 
-
-
-###
+### Function Call Overhead
+* Function call overhead in Python is relatively high, especially much higher than built-in functions. It is mainly due to the dynamic type checking of function arguments, **before** and **after** the function call
 
