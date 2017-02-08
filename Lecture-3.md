@@ -72,7 +72,7 @@ In [16]: x = 0
     ...:
 
 In [17]: %timeit outer_1()
-10 loops, best of 3: 45.6 ms per loop
+100 loops, best of 3: 22.8 ms per loop
 ```
 ```bash
 In [19]: x = 0
@@ -82,9 +82,9 @@ In [19]: x = 0
     ...:         x = x + i
     ...:
     ...: def outer_2():
-    ...:     aggregate(range(10000))
+    ...:     aggregate(range(100000))
     ...:
 
-In [20]: %timeit outer_2()
-100 loops, best of 3: 3.19 ms per loop
+In [20]: %timeit -n100 outer_2()
+100 loops, best of 3: 13.9 ms per loop
 ```
