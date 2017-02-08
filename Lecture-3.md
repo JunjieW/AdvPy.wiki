@@ -95,6 +95,7 @@ In [20]: %timeit -n100 outer_2()
 * The `in` and `not in` operator is very fast, both dict and set are implemented using a **hash table**
 * Checking for membership in a `list` or `tuple` is not as efficient
 * **Conclusion**: if need checking membership very often, use `dict` or `set` as container rather than `list`.
+* Does it mean we need to convert list to set everytime we try to search? Of course NO.
 * Demo
 ```bash
 In [26]: letters = [x for x in 'abcdefghijklmnopqrstuvwxyz'*1000+'%']
@@ -108,12 +109,11 @@ In [36]: %timeit -n1000 '%' in letters
 ```bash
 In [38]: letters = set('abcdefghijklmnopqrstuvwxyz'*1000+'%')
 
-In [39]: 'a' in letters
-Out[39]: True
-
 In [40]: %timeit -n1000 'a' in letters
 1000 loops, best of 3: 190 ns per loop
 
 In [41]: %timeit -n1000 '%' in letters
 1000 loops, best of 3: 190 ns per loop
 ```
+
+
