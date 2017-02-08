@@ -142,12 +142,38 @@ def cache(f):
 
 ### Optimizing Loops
 
-* `.` - the attributes referencing operator has significant overhead.
-* 
+* `.` - the dot operator, i.e. attributes referencing operator does a lot to support dynamic attributes as well as multiple namespaces
+    * So, if possible, save the methods reference to variables, then use that variable to call the functions inside a loop
+* Use local variable 
+    * Another optimization for the loop version is to use local variables rather than global variables as these can be accessed much more efficiently in Python
+    * Notice: Optimizing code may result in performance improvements, but it often comes at a cost of readablitiy
+* Use `map` function to replace loop
+* Use **list comprehension**
+    * List comprehension is faster because it is optimized for the Python interpreter to spot a predictable pattern during looping. 
+    * Besides the syntactic benefit of list comprehensions, they are often as fast or faster than equivalent use of map
+    
 
 
 ### Import Overhead
-* 
+* `import` can be use anywhere. 
+* Sometimes it's useful to place them inside functions to **restrict their visibility** and/or **reduce initial startup time**
+* Although Python’s interpreter is optimized to not import the same module multiple times, repeatedly executing an import statement can seriously affect performance in some circumstances
+
+```python
+def func1():
+    import string
+    string.lower('Python')
+```
+```python
+import string
+def func2():
+    string.lower('Python')
+```
+```python
+# Note that using string methods avoids the need to import at all, and runs even faster.
+def func3():
+    'Python'.lower()
+```
 
 
 
