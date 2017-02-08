@@ -89,3 +89,6 @@ In [19]: x = 0
 In [20]: %timeit -n100 outer_2()
 100 loops, best of 3: 13.9 ms per loop
 ```
+
+### Membership Testing
+* What is the best datatype (dicts, sets, lists, and tuples, etc.) to use when searching for elements?
