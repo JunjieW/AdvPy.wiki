@@ -28,11 +28,14 @@ In [4]: %timeit -n 100000 my_function()
 ```
 * Why does it get different? **hint: read the documentation.**
 
-## Built-in Functions
+### Built-in Functions
 * How can I speed up my function?
     * Use built-in funciton. built-in functions are written in C, and so are generally very fast
     * Another performance improvement is to use intrinsic operators (+, -, *, etc.) instead of a user defined function
     * Example 1: `my_min(valuse)` vs `min()`
+    * Example 2: `map(lambda x,y: x+y, random_numbers, random_numbers2)` vs. `map(operator.add, random_numbers, random_numbers2)`
+    * Notice: Why do we convert the map to a list in the above code? In Python 3.5, the map function returns an iterator that does not evaluate the arguments until it needs to. By converting the iterator to a list, we are forcing map to compute every value.
+
 ```bash
 In [7]: %timeit -n100000 my_min(random_numbers)
 100000 loops, best of 3: 45.6 µs per loop
@@ -40,7 +43,8 @@ In [7]: %timeit -n100000 my_min(random_numbers)
 In [8]: %timeit -n100000 min(random_numbers)
 100000 loops, best of 3: 28.4 µs per loop
 ```
-    * Example 2: `map(lambda x,y: x+y, random_numbers, random_numbers2)` vs. `map(operator.add, random_numbers, random_numbers2)`
+
+
 ```bash
 In [12]: %timeit -n1 list(map(lambda x,y: x+y, random_numbers, random_numbers2))
 1 loop, best of 3: 476 ms per loop
@@ -50,7 +54,6 @@ In [13]: import operator
 In [14]: %timeit -n1 list(map(operator.add, random_numbers, random_numbers2))
 1 loop, best of 3: 343 ms per loop
 ```
-    * Notice: Why do we convert the map to a list in the above code? In Python 3.5, the map function returns an iterator that does not evaluate the arguments until it needs to. By converting the iterator to a list, we are forcing map to compute every value.
 
 
 
