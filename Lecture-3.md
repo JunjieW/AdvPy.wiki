@@ -92,3 +92,6 @@ In [20]: %timeit -n100 outer_2()
 
 ### Membership Testing
 * What is the best datatype (dicts, sets, lists, and tuples, etc.) to use when searching for elements?
+* The `in` and `not in` operator is very fast, both dict and set are implemented using a **hash table**
+* Checking for membership in a `list` or `tuple` is not as efficient
+* **Conclusion**: if need checking membership very often, use `dict` or `set` as container rather than `list`.
