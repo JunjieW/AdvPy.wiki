@@ -8,7 +8,7 @@
 ### Timing Python Code
 * `timeit` module, `timeit.timeit(my_function, number=100000)`. Only need to pass in the name of the function.
 * In IPython, use the `%timeit -n <loops>` or `%%timeit -n <loops>` magic functions. Requires the function call my_function() itself.
-* `%timeit my_function` is different `%timeit my_funciton()`
+* `%timeit my_function` is different `%timeit my_funciton()`, the first one is trying to reference a variable rather than call the function
 
 
 ###
