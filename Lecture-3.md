@@ -124,11 +124,24 @@ In [41]: %timeit -n1000 '%' in letters
 
 
 ### Decorator Caching
-* Can be used to cache result by using decorator
+* Python decorators are normally used for tracing, locking, or logging
+* Can be used to cache result needed later.
+    * For example, the warper: https://docs.python.org/2/library/functools.html#functools.wraps
 * Meanwhile, Decorators can be used for a variety of different purposes.
+```bash
+from functools import wraps
+def cache(f):
+    cache = { }
+    @wraps(f)
+    def wrap(*arg):
+        if arg not in cache: cache[arg] = f(*arg)
+        return cache[arg]
+    return wrap
+```
 
 
 ### Optimizing Loops
+
 * `.` - the attributes referencing operator has significant overhead.
 * 
 
