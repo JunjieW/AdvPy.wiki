@@ -104,3 +104,16 @@ In [35]: %timeit -n1000 'a' in letters
 
 In [36]: %timeit -n1000 '%' in letters
 1000 loops, best of 3: 979 µs per loop
+```
+```bash
+In [38]: letters = set('abcdefghijklmnopqrstuvwxyz'*1000+'%')
+
+In [39]: 'a' in letters
+Out[39]: True
+
+In [40]: %timeit -n1000 'a' in letters
+1000 loops, best of 3: 190 ns per loop
+
+In [41]: %timeit -n1000 '%' in letters
+1000 loops, best of 3: 190 ns per loop
+```
