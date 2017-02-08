@@ -123,9 +123,19 @@ In [41]: %timeit -n1000 '%' in letters
 * In this case, built-in function out-perform built-in operator
 
 
-### Decorator
+### Decorator Caching
 * Can be used to cache result by using decorator
+* Meanwhile, Decorators can be used for a variety of different purposes.
+
+
+### Optimizing Loops
+* `.` - the attributes referencing operator has significant overhead.
 * 
+
+
+### Import Overhead
+* 
+
 
 
 
