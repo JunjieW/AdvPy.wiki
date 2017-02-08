@@ -59,3 +59,18 @@ In [14]: %timeit -n1 list(map(operator.add, random_numbers, random_numbers2))
 ### Function Call Overhead
 * Function call overhead in Python is relatively high, especially much higher than built-in functions. It is mainly due to the dynamic type checking of function arguments, **before** and **after** the function call
 
+* Demo:
+```bash
+In [19]: x = 0
+    ...: def aggregate(list):
+    ...:     global x
+    ...:     for i in list:
+    ...:         x = x + i
+    ...:
+    ...: def outer_2():
+    ...:     aggregate(range(10000))
+    ...:
+
+In [20]: %timeit outer_2()
+100 loops, best of 3: 3.19 ms per loop
+```
