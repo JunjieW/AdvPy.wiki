@@ -16,10 +16,21 @@
 - Randomly samples the effective instruction pointer
 - Less overhead, but less precise
 
+### Why call counts & profiling statistics are useful?
+- identify bugs
+- identify possible tuning points
+- identify "hot loops" that should be carefully optimized
+- identify high level system design or algorithm adoption
+
+
 ### Python **standard** profiling modules
 
 #### `cProfile`
+- lowest overhead, written in C, may not be as widely available
 
 #### `profile`
+- Written in Python, so much higher overhead, but easier to extend
 
 #### Non-standard `line_profiler`, but popular for ipython & juputer-notebook
+
+
