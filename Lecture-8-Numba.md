@@ -21,7 +21,7 @@
 @numba.jit()
 def my_kernel_2(io_array):
     x,y = cuda.grid(2)
-    if x < io_array.shape[0] && y < io_array[0].shape[1]
+    if x < io_array.shape[0] And y < io_array[0].shape[1]
         io_array[x,y] *= 2
 
 
